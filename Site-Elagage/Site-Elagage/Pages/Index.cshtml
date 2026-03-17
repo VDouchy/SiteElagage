@@ -1,0 +1,157 @@
+﻿@page
+@using Site_Elagage.Model
+@model Site_Elagage.Pages.IndexModel
+@{
+    ViewData["Title"] = "Élagage Tourcoing - Accueil";
+}
+
+<section class="py-5 bg-white">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <div class="position-relative">
+                    <img src="https://www.elagage-hevea.com/static/version1773241688/frontend/Pixel/hevea/fr_FR/images/fr_FR/universe/bloc-arboristes-mobile.jpg" class="img-fluid rounded shadow-lg" alt="Élagueur en action">
+                    <div class="bg-success text-white p-3 rounded shadow position-absolute upper-50 start-50 translate-middle-y ms-4 d-none d-md-block">
+                        <span class="h4 fw-bold">10+</span><br>ans d'expérience
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 ps-lg-5">
+                <h6 class="text-success fw-bold text-uppercase mt-2">Qui sommes-nous ?</h6>
+                <h2 class="display-5 fw-bold mb-4">Votre expert en soins aux arbres à Tourcoing </h2>
+                <p class="lead text-muted mb-4">
+                    Passionnés par l'arboriculture, nous intervenons pour préserver la santé de vos arbres tout en garantissant la sécurité de votre environnement.
+                    Nous mettons un point d'honneur à revaloriser et recycler le bois récupéré.
+                </p>
+
+                <ul class="list-unstyled mb-4">
+                    <li class="mb-2">
+                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                        <strong>Professionnalisme :</strong> Matériel certifié et techniques sécurisées.
+                    </li>
+                    <li class="mb-2">
+                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                        <strong>Respect de l'arbre :</strong> Taille raisonnée pour une croissance saine.
+                    </li>
+                    <li class="mb-2">
+                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                        <strong>Chantiers propres :</strong> Nous évacuons tous les déchets verts.
+                    </li>
+                </ul>
+
+                <a href="#contact" class="btn btn-success btn-lg px-4 shadow">Demander un devis gratuit</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container my-5 bg-success">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Nos Réalisations</h2>
+        <hr class="mx-auto" style="width: 50px; height: 3px; background-color: #198754;">
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://c8.alamy.com/compfr/c282a5/le-tronc-de-l-arbre-de-chene-coupe-en-plusieurs-morceaux-de-bois-pres-d-un-sentier-dans-la-campagne-avec-des-arbres-c282a5.jpg" class="card-img-top" alt="Élagage chêne" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Taille de réduction</h5>
+                    <p class="card-text text-muted">Intervention sur un chêne.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://www.arboplus.ca/blog/wp-content/uploads/2021/10/abattage-dun-arbre-a-montreal-par-arboplus.jpg" class="card-img-top" alt="Abattage délicat" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Abattage délicat</h5>
+                    <p class="card-text text-muted">Abattage d'un arbre.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://www.jardiner-malin.fr/wp-content/uploads/2019/06/haie-de-cypres-de-leyland.jpg" class="card-img-top" alt="Taille de haie" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Taille de haie</h5>
+                    <p class="card-text text-muted">Remise en forme d'une haie.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-5">
+        <a asp-page="/Gallery" class="btn btn-outline-light btn-lg px-4">
+            Voir plus de photos
+        </a>
+    </div>
+</section>
+
+
+
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7 order-2 order-lg-1">
+                <div class="ratio ratio-16x9 shadow rounded overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47940.20001433212!2d3.11651278119986!3d50.72108633085495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c328d4be0a275d%3A0x252e317d7dad858f!2s59200%20Tourcoing!5e1!3m2!1sfr!2sfr!4v1773581096687!5m2!1sfr!2sfr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            <div class="col-lg-5 order-1 order-lg-2 mb-4 mb-lg-0 ps-lg-5">
+                <h2 class="fw-bold mb-3">Secteur Tourcoing</h2>
+                <p class="text-muted">Nous intervenons sur un rayon de 20km autour de Tourcoing (Bondues, Mouvaux, Roncq, Neuville-en-Ferrain).</p>
+                <div class="bg-success text-white p-3 rounded-3 shadow-sm">
+                    <p class="mb-0"><i class="bi bi-geo-alt-fill me-2"></i>Déplacement et devis 100% gratuits.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="py-5 bg-dark text-white">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">Votre demande de devis !</h2>
+                    <p class="text-light">Remplissez le formulaire ci-dessous.</p>
+                </div>
+                <form asp-controller="Email" asp-action="EnvoyerEmail" method="post" class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label">Nom</label>
+                        <input name="Last_Name" class="form-control rounded-0" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Prénom</label>
+                        <input name="First_Name" class="form-control rounded-0">
+                    </div>
+                    <div class="col-md-12">
+                        <label class="form-label">Email</label>
+                        <input name="Email" type="email" class="form-control rounded-0" required>
+                    </div>
+                    <div class="col-md-12">
+                        <label class="form-label">Sujet</label>
+                        <select name="Sujet" class="form-select rounded-0" required>
+                            <option value="">Choisissez...</option>
+                            <option value="Élagage">Élagage</option>
+                            <option value="Abattage">Abattage</option>
+                            <option value="Taille de haie">Taille de haie</option>
+                        </select>
+                    </div>
+                    <div class="col-md-12">
+                        <label class="form-label">Message</label>
+                        <textarea name="Message" class="form-control rounded-0" rows="4" required></textarea>
+                    </div>
+                    <div class="col-12 text-center mt-4">
+                        <button type="submit" class="btn btn-success btn-lg px-5 rounded-pill shadow">Envoyer votre demande </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>

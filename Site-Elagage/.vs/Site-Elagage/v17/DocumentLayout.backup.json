@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\model\\contactformmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\model\\contactformmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\pages\\gallery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\pages\\gallery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\pages\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\pages\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\pages\\succes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\pages\\succes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\repository\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\repository\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\controllers\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\controllers\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\interfaces\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\interfaces\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\dbmanager\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\dbmanager\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\migrations\\20260306090405_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\migrations\\20260306090405_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|c:\\users\\vdouc\\source\\repos\\site-elagage\\site-elagage\\site-elagage.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B612DC90-4118-43DD-8033-4A696C096FB1}|Site-Elagage\\Site-Elagage.csproj|solutionrelative:site-elagage\\site-elagage.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Program.cs",
+              "RelativeDocumentMoniker": "Site-Elagage\\Program.cs",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Program.cs",
+              "RelativeToolTip": "Site-Elagage\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T09:51:06.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Site-Elagage\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Site-Elagage\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:54:52.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactFormModel.cs",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Model\\ContactFormModel.cs",
+              "RelativeDocumentMoniker": "Site-Elagage\\Model\\ContactFormModel.cs",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Model\\ContactFormModel.cs",
+              "RelativeToolTip": "Site-Elagage\\Model\\ContactFormModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T09:57:27.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Site-Elagage\\Pages\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Contact.cshtml",
+              "RelativeToolTip": "Site-Elagage\\Pages\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T09:54:34.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Site-Elagage\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Site-Elagage\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T09:54:06.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\appsettings.json",
+              "RelativeDocumentMoniker": "Site-Elagage\\appsettings.json",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\appsettings.json",
+              "RelativeToolTip": "Site-Elagage\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T14:54:24.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Site-Elagage\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\appsettings.Development.json",
+              "RelativeToolTip": "Site-Elagage\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T10:43:55.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Succes.cshtml",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Succes.cshtml",
+              "RelativeDocumentMoniker": "Site-Elagage\\Pages\\Succes.cshtml",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Succes.cshtml",
+              "RelativeToolTip": "Site-Elagage\\Pages\\Succes.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T12:35:16.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Site-Elagage\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Site-Elagage\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T09:11:44.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Gallery.cshtml",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Gallery.cshtml",
+              "RelativeDocumentMoniker": "Site-Elagage\\Pages\\Gallery.cshtml",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Pages\\Gallery.cshtml",
+              "RelativeToolTip": "Site-Elagage\\Pages\\Gallery.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T13:08:31.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Repository\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "Site-Elagage\\Repository\\ContactRepository.cs",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Repository\\ContactRepository.cs",
+              "RelativeToolTip": "Site-Elagage\\Repository\\ContactRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T07:57:41.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Service\\EmailService.cs",
+              "RelativeDocumentMoniker": "Site-Elagage\\Service\\EmailService.cs",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Service\\EmailService.cs",
+              "RelativeToolTip": "Site-Elagage\\Service\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:07:09.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\DbManager\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Site-Elagage\\DbManager\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\DbManager\\AppDbContext.cs",
+              "RelativeToolTip": "Site-Elagage\\DbManager\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T10:33:39.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Controllers\\Email.cs",
+              "RelativeDocumentMoniker": "Site-Elagage\\Controllers\\Email.cs",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Controllers\\Email.cs",
+              "RelativeToolTip": "Site-Elagage\\Controllers\\Email.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T10:48:56.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IContactRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Interfaces\\IContactRepository.cs",
+              "RelativeDocumentMoniker": "Site-Elagage\\Interfaces\\IContactRepository.cs",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Interfaces\\IContactRepository.cs",
+              "RelativeToolTip": "Site-Elagage\\Interfaces\\IContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T07:53:04.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Site-Elagage\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "Site-Elagage\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:06:39.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260306090405_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Migrations\\20260306090405_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Site-Elagage\\Migrations\\20260306090405_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Migrations\\20260306090405_InitialCreate.cs",
+              "RelativeToolTip": "Site-Elagage\\Migrations\\20260306090405_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:04:05.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Site-Elagage.csproj",
+              "DocumentMoniker": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Site-Elagage.csproj",
+              "RelativeDocumentMoniker": "Site-Elagage\\Site-Elagage.csproj",
+              "ToolTip": "C:\\Users\\vdouc\\source\\repos\\Site-Elagage\\Site-Elagage\\Site-Elagage.csproj",
+              "RelativeToolTip": "Site-Elagage\\Site-Elagage.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-05T09:51:45.909Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
